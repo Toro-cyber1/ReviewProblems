@@ -1,0 +1,28 @@
+
+class Program
+{
+    static void Main()
+    {
+        Console.WriteLine("Enter first integer");
+        string input1 = Console.ReadLine();
+
+        Console.WriteLine("Enter second integer");
+        string input2 = Console.ReadLine();
+
+        int a = int.Parse(input1);
+        int b = int.Parse(input2);
+
+        int sum       = a + b;
+        int product   = a * b;
+        int diff      = a - b;
+        int quotient  = a / b;
+        int remainder = a % b;
+
+        Console.WriteLine("Resultat:");
+        Console.WriteLine(sum);
+        Console.WriteLine(product);
+        Console.WriteLine(diff);
+        Console.WriteLine(quotient);
+        Console.WriteLine(remainder);
+    }
+}
